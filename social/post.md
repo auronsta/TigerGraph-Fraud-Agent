@@ -79,9 +79,9 @@ Built with:
 🖥️ FastAPI + D3.js Analyst Dashboard
 
 Read the full technical deep-dive and watch the demo:
-📝 Blog: https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/blob/main/blog/draft.md
-🎥 Demo: https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/blob/main/demo/script.md
-💻 Code: https://github.com/Anurag-M1/TigerGraph-Fraud-Agent
+📝 Blog: https://github.com/auronsta/TigerGraph-Fraud-Agent/blob/main/blog/draft.md
+🎥 Demo: https://github.com/auronsta/TigerGraph-Fraud-Agent/blob/main/demo/script.md
+💻 Code: https://github.com/auronsta/TigerGraph-Fraud-Agent
 
 #TigerGraph #FraudDetection #GraphAI #LangGraph #FinTech #MachineLearning #AutonomousAgents
 
@@ -122,9 +122,9 @@ We didn’t just build a prompt; we empirically calibrated and validated our sys
 
 Check out our full open-source repository, GSQL schemas, and interactive Analyst Dashboard!
 
-🔗 **GitHub Repository:** https://github.com/Anurag-M1/TigerGraph-Fraud-Agent  
-📹 **Video Demo Script:** https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/blob/main/demo/script.md  
-📄 **Technical Deep-Dive Blog:** https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/blob/main/blog/draft.md  
+🔗 **GitHub Repository:** https://github.com/auronsta/TigerGraph-Fraud-Agent  
+📹 **Video Demo Script:** https://github.com/auronsta/TigerGraph-Fraud-Agent/blob/main/demo/script.md  
+📄 **Technical Deep-Dive Blog:** https://github.com/auronsta/TigerGraph-Fraud-Agent/blob/main/blog/draft.md  
 
 Special thanks to the @TigerGraphDB and @247pmstudio teams for hosting the Hacker House Goa build!
 

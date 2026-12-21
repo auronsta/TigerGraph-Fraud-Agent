@@ -3,7 +3,7 @@
 **Project Title:** TigerGraph Autonomous Agentic Fraud Defense (`HHGOA`)  
 **Tagline:** *The LLM Reasons, the Policy Engine Decides: Autonomous Fraud Defense on 590,742 Transactions & TigerGraph*  
 **Track:** Agentic AI & Graph Intelligence / Financial Fraud Defense  
-**Repository:** [https://github.com/Anurag-M1/TigerGraph-Fraud-Agent](https://github.com/Anurag-M1/TigerGraph-Fraud-Agent)  
+**Repository:** [https://github.com/auronsta/TigerGraph-Fraud-Agent](https://github.com/auronsta/TigerGraph-Fraud-Agent)  
 **Submission Deadline:** September 24, 2026 — 11:59 PM IST  
 
 ---
@@ -51,12 +51,12 @@
 
 ## 🔗 Key Links to Include in Submission
 
-- **GitHub Repository:** [https://github.com/Anurag-M1/TigerGraph-Fraud-Agent](https://github.com/Anurag-M1/TigerGraph-Fraud-Agent)
-- **Technical Deep-Dive Blog:** [https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/blob/main/blog/draft.md](https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/blob/main/blog/draft.md)
-- **Demo Video Script (3:30–4:45 min):** [https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/blob/main/demo/script.md](https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/blob/main/demo/script.md)
-- **Social Media Announcements (X & LinkedIn):** [https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/blob/main/social/post.md](https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/blob/main/social/post.md)
-- **20 Validated Case JSONs:** [https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/tree/main/cases](https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/tree/main/cases)
-- **8 Innovation Exploration JSONs:** [https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/tree/main/exploration](https://github.com/Anurag-M1/TigerGraph-Fraud-Agent/tree/main/exploration)
+- **GitHub Repository:** [https://github.com/auronsta/TigerGraph-Fraud-Agent](https://github.com/auronsta/TigerGraph-Fraud-Agent)
+- **Technical Deep-Dive Blog:** [https://github.com/auronsta/TigerGraph-Fraud-Agent/blob/main/blog/draft.md](https://github.com/auronsta/TigerGraph-Fraud-Agent/blob/main/blog/draft.md)
+- **Demo Video Script (3:30–4:45 min):** [https://github.com/auronsta/TigerGraph-Fraud-Agent/blob/main/demo/script.md](https://github.com/auronsta/TigerGraph-Fraud-Agent/blob/main/demo/script.md)
+- **Social Media Announcements (X & LinkedIn):** [https://github.com/auronsta/TigerGraph-Fraud-Agent/blob/main/social/post.md](https://github.com/auronsta/TigerGraph-Fraud-Agent/blob/main/social/post.md)
+- **20 Validated Case JSONs:** [https://github.com/auronsta/TigerGraph-Fraud-Agent/tree/main/cases](https://github.com/auronsta/TigerGraph-Fraud-Agent/tree/main/cases)
+- **8 Innovation Exploration JSONs:** [https://github.com/auronsta/TigerGraph-Fraud-Agent/tree/main/exploration](https://github.com/auronsta/TigerGraph-Fraud-Agent/tree/main/exploration)
 
 ---
 
